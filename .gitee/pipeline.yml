@@ -1,0 +1,39 @@
+# Gitee Pipeline - 自动部署到 Gitee Pages
+# 首次使用需要：
+# 1. 在仓库设置中开启 Gitee Pages（分支: gh-pages, 目录: /）
+# 2. 在仓库 -> 设置 -> 私人令牌 中创建 Token
+# 3. 在流水线 -> 设置 -> 环境变量 中添加 GITEE_TOKEN
+
+kind: pipeline
+name: deploy-gitee-pages
+triggers:
+  push:
+    branches:
+      - master
+
+stages:
+  - name: build-and-deploy
+    jobs:
+      - name: build
+        runs-on: node:18
+        steps:
+          - name: checkout
+            uses: actions/checkout@v4
+
+          - name: install
+            run: npm ci
+
+          - name: build
+            run: npm run build
+            env:
+              SITE_URL: "https://thankod.gitee.io"
+
+          - name: deploy
+            run: |
+              cd build
+              git init
+              git config user.name "Gitee Pages Bot"
+              git config user.email "bot@gitee.com"
+              git add -A
+              git commit -m "deploy: $(date '+%Y-%m-%d %H:%M:%S')"
+              git push --force "https://thankod:${{ GITEE_TOKEN }}@gitee.com/thankod/data-structure-tutorial.git" master:gh-pages

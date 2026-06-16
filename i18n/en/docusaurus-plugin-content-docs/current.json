@@ -1,0 +1,14 @@
+{
+  "sidebar.tutorialSidebar.category.线性结构": {
+    "message": "Linear Structures",
+    "description": "The label for category 线性结构 in sidebar tutorialSidebar"
+  },
+  "sidebar.tutorialSidebar.category.哈希与树": {
+    "message": "Hash & Trees",
+    "description": "The label for category 哈希与树 in sidebar tutorialSidebar"
+  },
+  "sidebar.tutorialSidebar.category.图与算法": {
+    "message": "Graphs & Algorithms",
+    "description": "The label for category 图与算法 in sidebar tutorialSidebar"
+  }
+}
