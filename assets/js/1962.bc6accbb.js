@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkdata_structure_site=self.webpackChunkdata_structure_site||[]).push([["1962"],{4737(e,t,s){s.d(t,{createPieServices:()=>a.f});var a=s(532);s(9302)}}]);

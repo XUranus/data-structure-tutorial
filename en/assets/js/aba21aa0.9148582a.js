@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkdata_structure_site=self.webpackChunkdata_structure_site||[]).push([["3747"],{7093(e){e.exports=JSON.parse('{"name":"docusaurus-plugin-content-docs","id":"default"}')}}]);

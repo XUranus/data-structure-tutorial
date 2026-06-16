@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkdata_structure_site=self.webpackChunkdata_structure_site||[]).push([["173"],{7180(e,t,s){s.d(t,{createPacketServices:()=>a.$});var a=s(4824);s(9302)}}]);
