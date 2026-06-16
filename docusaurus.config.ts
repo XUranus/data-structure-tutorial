@@ -11,7 +11,7 @@ const config: Config = {
     v4: true,
   },
 
-  url: process.env.SITE_URL || 'https://xuranus.github.io',
+  url: 'https://xuranus.github.io',
   baseUrl: '/data-structure-tutorial/',
 
   onBrokenLinks: 'warn',
